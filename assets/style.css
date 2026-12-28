@@ -1,0 +1,77 @@
+
+/* FashionIQ - Premium Dashboard Theme */
+
+.stApp {
+    background: #0B1120;
+    color: #F8FAFC;
+}
+
+[data-testid="stHeader"] {
+    background: rgba(11, 17, 32, 0.95);
+}
+
+.block-container {
+    max-width: 1450px;
+    padding: 2rem 3rem 3rem;
+}
+
+h1, h2, h3 {
+    color: #F8FAFC !important;
+    letter-spacing: -0.5px;
+}
+
+p, label, .stCaption {
+    color: #94A3B8;
+}
+
+[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #19243A, #131C2E);
+    border: 1px solid #283650;
+    padding: 22px;
+    border-radius: 15px;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #A5B4FC !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #FFFFFF !important;
+    font-weight: 700;
+}
+
+[data-testid="stSidebar"] {
+    background: #111827;
+    border-right: 1px solid #263449;
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #29364C;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+div[data-testid="stPlotlyChart"] {
+    background: #111827;
+    border: 1px solid #263449;
+    border-radius: 15px;
+    padding: 12px;
+}
+
+.stButton > button {
+    background: #7C3AED;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 9px 20px;
+}
+
+.stButton > button:hover {
+    background: #6D28D9;
+    color: white;
+}
+
+hr {
+    border-color: #29364C;
+}
+
